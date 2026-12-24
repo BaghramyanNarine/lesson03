@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:3000/api/books?author=Толстой
+method: GET
+queryParams:
+  author: Толстой
+order: 2000

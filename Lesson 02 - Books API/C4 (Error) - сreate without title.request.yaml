@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3000/api/books
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"author\": \"Антон Чехов\",\r
+
+    \  \"year\": 1896\r
+
+    }"
+order: 7000

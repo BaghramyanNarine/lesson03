@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/api/books
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Мастер и Маргарита\",\r
+
+    \  \"author\": \"Михаил Афанасьевич Булгаков\",\r
+
+    \  \"year\": 1967\r
+
+    }"
+order: 6000

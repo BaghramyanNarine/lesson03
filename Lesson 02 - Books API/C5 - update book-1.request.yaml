@@ -1,0 +1,5 @@
+$kind: http-request
+name: C5 - update book
+url: http://localhost:3000/api/books/999
+method: PUT
+order: 8516

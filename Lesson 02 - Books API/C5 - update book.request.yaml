@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/api/books/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"title\": \"Война и мир (новое издание)\",\r
+
+    \  \"author\": \"Лев Николаевич Толстой\",\r
+
+    \  \"year\": 1869\r
+
+    }"
+order: 9000
